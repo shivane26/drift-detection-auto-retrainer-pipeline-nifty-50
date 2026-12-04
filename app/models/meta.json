@@ -1,9 +1,9 @@
 {
-  "auc": 0.6062328656668279,
-  "accuracy": 0.5112107623318386,
+  "auc": 0.6333333333333333,
+  "accuracy": 0.5426008968609866,
   "horizon_days": 3,
   "threshold_return": 0.004,
-  "trained_at": "2026-12-03 13:13:43",
+  "trained_at": "2026-12-04 19:40:16",
   "features": [
     [
       "Open",
@@ -86,7 +86,7 @@
       ""
     ]
   ],
-  "retrain_reason": "KS test on Open: 0.2478 > 0.15; KS test on High: 0.2301 > 0.15; KS test on Low: 0.2301 > 0.15; KS test on Close: 0.2301 > 0.15; KS test on Volume: 0.4425 > 0.15; KS test on ret_lag_1: 0.1504 > 0.15; KS test on ret_lag_2: 0.1593 > 0.15; KS test on ret_lag_3: 0.1593 > 0.15; KS test on ret_lag_5: 0.1681 > 0.15; Performance drop: AUC decreased by 0.0749",
-  "previous_auc": 0.529269472665699,
+  "retrain_reason": "KS test on Open: 0.2301 > 0.15; KS test on High: 0.2124 > 0.15; KS test on Low: 0.2124 > 0.15; KS test on Close: 0.2124 > 0.15; KS test on Volume: 0.4602 > 0.15; KS test on ret_lag_2: 0.1504 > 0.15; KS test on ret_lag_3: 0.1593 > 0.15; KS test on ret_lag_5: 0.1681 > 0.15; Performance drop: AUC decreased by 0.1512",
+  "previous_auc": 0.6062328656668279,
   "previous_accuracy": 0.5112107623318386
 }
