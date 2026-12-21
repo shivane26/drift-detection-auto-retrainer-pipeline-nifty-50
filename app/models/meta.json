@@ -3,7 +3,7 @@
   "accuracy": 0.5135135135135135,
   "horizon_days": 3,
   "threshold_return": 0.004,
-  "trained_at": "2026-12-20 16:01:28",
+  "trained_at": "2026-12-21 20:09:13",
   "features": [
     [
       "Open",
@@ -86,7 +86,7 @@
       ""
     ]
   ],
-  "retrain_reason": "KS test on Volume: 0.5115 > 0.15",
-  "previous_auc": 0.6028985507246377,
-  "previous_accuracy": 0.5201793721973094
+  "retrain_reason": "KS test on Volume: 0.5115 > 0.15; Performance drop: AUC decreased by 0.0574",
+  "previous_auc": 0.6122482131254061,
+  "previous_accuracy": 0.5135135135135135
 }
